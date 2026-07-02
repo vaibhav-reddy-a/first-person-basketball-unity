@@ -1,0 +1,13 @@
+# Unity standard ignores (only Assets/ + settings belong in VCS;
+# this repo intentionally ships only Assets/HoopsFPS + README)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.user
+.DS_Store
